@@ -46,7 +46,7 @@
     "prettier": "^4.0.0-alpha.8",
     "prettier-plugin-sql-cst": "^0.11.0",
     "sass": "^1.72.0",
-    "supabase": "^1.151.1",
+    "supabase": "^3.8.0",
     "turbo": "2.0.4"
   },
   "repository": {
